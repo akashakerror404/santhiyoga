@@ -133,7 +133,6 @@ export default function App() {
 
       {/* --- HERO SECTION --- */}
       <section id="hero" className="relative min-h-[calc(100vh-5rem)] flex items-center justify-center bg-stone-900 overflow-hidden">
-        {/* Hero Background with Rich Kerala Imagery */}
         <div className="absolute inset-0">
           <img 
             src="https://images.unsplash.com/photo-1545205597-3d9d02c29597?auto=format&fit=crop&w=2000&q=80" 
@@ -153,7 +152,7 @@ export default function App() {
                 className="inline-flex items-center space-x-2 bg-emerald-500/10 backdrop-blur-md border border-emerald-500/30 px-4 py-1.5 rounded-full text-emerald-300 text-sm font-medium"
               >
                 <Sparkles className="w-4 h-4 text-emerald-400" />
-                <span>An Authentic Sanctuary in Wayanad, Kerala</span>
+                <span>An Authentic Sanctuary in Koyilandy, Kerala</span>
               </motion.div>
 
               <motion.h1 
@@ -171,7 +170,7 @@ export default function App() {
                 transition={{ duration: 0.8, delay: 0.4 }}
                 className="text-lg text-stone-300 max-w-2xl font-light leading-relaxed"
               >
-                Experience authentic yoga training, traditional naturopathy treatments, and holistic wellness programs nestled amidst the pristine, mist-clad hills of Wayanad.
+                Experience authentic yoga training, traditional naturopathy treatments, and holistic wellness programs nestled in the serene landscapes of Meppayur, Koyilandy.
               </motion.p>
 
               <motion.div 
@@ -196,7 +195,6 @@ export default function App() {
               </motion.div>
             </div>
 
-            {/* Floating Stats Side */}
             <div className="md:col-span-4 lg:col-span-5 flex flex-col gap-4 sm:flex-row md:flex-col justify-center items-center">
               {[
                 { title: 'Yoga Training', desc: 'Authentic Vedic Lineages', icon: Compass, color: 'text-amber-400' },
@@ -254,7 +252,7 @@ export default function App() {
             </div>
             
             <p className="text-stone-600 font-light leading-relaxed text-base">
-              Rooted in the eternal wisdom of authentic Indian traditions, our center is dedicated to promoting physical vitality, mental clarity, and spiritual elevation. We bridge ancient Vedic paths with nature-based modern systems to cultivate holistic healing.
+              Rooted in the eternal wisdom of authentic Indian traditions, our center in Meppayur is dedicated to promoting physical vitality, mental clarity, and spiritual elevation. We bridge ancient Vedic paths with nature-based modern systems to cultivate holistic healing.
             </p>
 
             <div className="grid sm:grid-cols-2 gap-4 pt-4">
@@ -270,16 +268,6 @@ export default function App() {
                 </div>
               ))}
             </div>
-
-            <div className="pt-4">
-              <button 
-                onClick={() => scrollToSection('contact')} 
-                className="inline-flex items-center space-x-2 text-emerald-800 font-semibold hover:text-emerald-900 group text-sm"
-              >
-                <span>Discover our philosophy</span>
-                <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
-              </button>
-            </div>
           </motion.div>
         </motion.div>
       </section>
@@ -287,7 +275,6 @@ export default function App() {
       {/* --- SERVICES SECTION --- */}
       <section id="services" className="bg-[#F2EFE9] py-24 border-y border-stone-200/50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          
           <div className="text-center max-w-3xl mx-auto mb-16 space-y-3">
             <span className="text-emerald-700 font-semibold tracking-widest text-xs uppercase block">Our Pathways</span>
             <h2 className="text-3xl sm:text-4xl font-serif text-stone-900 font-bold">Holistic Therapeutic Programs</h2>
@@ -357,7 +344,6 @@ export default function App() {
               </motion.div>
             ))}
           </div>
-
         </div>
       </section>
 
@@ -373,7 +359,7 @@ export default function App() {
             { title: 'Certified Yoga Trainers', desc: 'Learn under authentic instructors dedicated to preserving traditional practices.', icon: Award },
             { title: 'Personalized Treatment Plans', desc: 'No generic formulas. Every treatment and diet path is built specifically around your body profile.', icon: Activity },
             { title: 'Natural Healing Methods', desc: 'Pure, scientifically sound naturopathy principles completely devoid of synthetic substances.', icon: Leaf },
-            { title: 'Peaceful Kerala Environment', desc: 'Immerse deep into calm, pollution-free settings looking over natural highlands in Wayanad.', icon: Compass },
+            { title: 'Peaceful Kerala Environment', desc: 'Immerse deep into calm settings right near Meppayur, designed entirely around quiet restorative spaces.', icon: Compass },
             { title: 'Holistic Wellness Approach', desc: 'We align physical healing alongside energetic and mindfulness coaching for deep structural harmony.', icon: ShieldCheck },
             { title: 'Affordable Programs', desc: 'Premium, comfortable, and accessible residential options without standard clinical markups.', icon: Users },
           ].map((item, index) => (
@@ -398,7 +384,6 @@ export default function App() {
       {/* --- GALLERY SECTION --- */}
       <section id="gallery" className="bg-[#F2EFE9] py-24 border-y border-stone-200/50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          
           <div className="text-center max-w-3xl mx-auto mb-16 space-y-3">
             <span className="text-emerald-700 font-semibold tracking-widest text-xs uppercase block">Visual Tour</span>
             <h2 className="text-3xl sm:text-4xl font-serif text-stone-900 font-bold">Glimpses of Our Sanctuary</h2>
@@ -409,7 +394,7 @@ export default function App() {
               { src: 'https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=800&q=80', tag: 'Asana Practice' },
               { src: 'https://images.unsplash.com/photo-1512438248247-f0f2a5a8b7f0?auto=format&fit=crop&w=800&q=80', tag: 'Naturopathy Care' },
               { src: 'https://images.unsplash.com/photo-1518241353330-0f7941c2d9b5?auto=format&fit=crop&w=800&q=80', tag: 'Zen Meditation' },
-              { src: 'https://images.unsplash.com/photo-1473448912268-2022ce9509d8?auto=format&fit=crop&w=800&q=80', tag: 'Wayanad Nature' },
+              { src: 'https://images.unsplash.com/photo-1473448912268-2022ce9509d8?auto=format&fit=crop&w=800&q=80', tag: 'Kerala Nature' },
             ].map((img, index) => (
               <div key={index} className="relative rounded-2xl overflow-hidden h-72 shadow-md group cursor-pointer">
                 <img 
@@ -437,7 +422,7 @@ export default function App() {
         <div className="grid md:grid-cols-3 gap-8">
           {[
             {
-              text: "“Santhi Yoga entirely realigned my relationship with my bodily health. Staying in Wayanad combined with pristine detoxification protocols relieved chronic stresses I carried for over a decade.”",
+              text: "“Santhi Yoga entirely realigned my relationship with my bodily health. Staying in Meppayur combined with pristine detoxification protocols relieved chronic stresses I carried for over a decade.”",
               name: "Anjali Menon",
               role: "IT Professional, Kochi"
             },
@@ -500,7 +485,15 @@ export default function App() {
                 </div>
                 <div>
                   <h4 className="font-serif font-bold text-stone-900 text-base">Santhi Yoga & Nature Living Centre</h4>
-                  <p className="text-stone-600 font-light text-sm mt-0.5">Wayanad, Kerala, India</p>
+                  <p className="text-stone-600 font-light text-sm mt-0.5">Highschool, Meppayur, Koyilandy, Kerala 673524</p>
+                  <a 
+                    href="https://maps.app.goo.gl/6AUgguaMJWgCtwhH6" 
+                    target="_blank" 
+                    rel="noopener noreferrer"
+                    className="text-xs text-emerald-700 font-semibold underline hover:text-emerald-800 mt-1 inline-block"
+                  >
+                    Open in Google Maps
+                  </a>
                 </div>
               </div>
 
@@ -525,11 +518,11 @@ export default function App() {
               </div>
             </div>
 
-            {/* Google Maps Responsive Frame */}
+            {/* Google Maps Embed focused on Meppayur / Koyilandy area */}
             <div className="rounded-2xl overflow-hidden shadow-md border border-stone-200 h-64 bg-stone-100">
               <iframe 
                 title="Santhi Yoga Center Location Map"
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3903.2847050302484!2d76.13012!3d11.72456!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba60c2395555555%3A0x6b772c9fd5b19fa2!2sWayanad%2C%20Kerala!5e0!3m2!1sen!2sin!4v1710000000000!5m2!1sen!2sin"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3910.1415714088034!2d75.7171954!3d11.4727196!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba663b6ffffffff%3A0xc49b7ab54b9d3326!2sMeppayur%2C%20Kerala%20673524!5e0!3m2!1sen!2sin!4v1710000000000!5m2!1sen!2sin"
                 className="w-full h-full border-0" 
                 allowFullScreen="" 
                 loading="lazy"
@@ -538,7 +531,7 @@ export default function App() {
             </div>
           </div>
 
-          {/* Consultation Contact Form */}
+          {/* Form */}
           <div className="lg:col-span-7 bg-white p-8 sm:p-10 rounded-3xl border border-stone-200/80 shadow-md">
             <h3 className="text-2xl font-serif font-bold text-stone-900 mb-6">Request Premium Consultation</h3>
             
@@ -608,7 +601,7 @@ export default function App() {
               <span className="text-lg font-serif font-bold tracking-wide">SANTHI YOGA</span>
             </div>
             <p className="text-sm font-light leading-relaxed text-stone-400 max-w-sm">
-              An authentic natural living sanctuary offering deep wellness transformations amidst the tranquil ecosystem of Wayanad, Kerala.
+              An authentic natural living sanctuary offering deep wellness transformations in Meppayur, Koyilandy, Kerala.
             </p>
           </div>
 
@@ -627,7 +620,7 @@ export default function App() {
 
           <div className="md:col-span-4 space-y-3">
             <h4 className="text-white font-serif font-bold text-sm tracking-wider uppercase">Contact Details</h4>
-            <p className="text-sm font-light">📍 Wayanad, Kerala, India</p>
+            <p className="text-sm font-light">📍 Highschool, Meppayur, Koyilandy, Kerala 673524</p>
             <p className="text-sm font-light">📞 +91 95446 95903</p>
             <p className="text-sm font-light">✉ santhiyogainternational@gmail.com</p>
           </div>
